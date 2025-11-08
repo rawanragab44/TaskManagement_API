@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Q8zF+r+Reno=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Domain\\TaskAPI.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ROWAN\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0\\system.componentmodel.annotations.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

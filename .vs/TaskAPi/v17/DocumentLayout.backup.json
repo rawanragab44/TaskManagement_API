@@ -1,0 +1,357 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB040644-6510-47E3-8707-B2362C02DA11}|TaskAPI.Infrastructure\\TaskAPI.Infrastructure.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.infrastructure\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB040644-6510-47E3-8707-B2362C02DA11}|TaskAPI.Infrastructure\\TaskAPI.Infrastructure.csproj|solutionrelative:taskapi.infrastructure\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.application\\responses\\requestresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|solutionrelative:taskapi.application\\responses\\requestresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.application\\validators\\taskvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|solutionrelative:taskapi.application\\validators\\taskvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A686FB61-3819-4396-A867-18FAF303DDF2}|TaskAPI.Domain\\TaskAPI.Domain.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.domain\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A686FB61-3819-4396-A867-18FAF303DDF2}|TaskAPI.Domain\\TaskAPI.Domain.csproj|solutionrelative:taskapi.domain\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3522CD9F-47B6-4205-B134-518E1EC25AF2}|TaskAPi.API\\TaskAPi.API.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.api\\middlewares\\timeoutmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3522CD9F-47B6-4205-B134-518E1EC25AF2}|TaskAPi.API\\TaskAPi.API.csproj|solutionrelative:taskapi.api\\middlewares\\timeoutmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3522CD9F-47B6-4205-B134-518E1EC25AF2}|TaskAPi.API\\TaskAPi.API.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3522CD9F-47B6-4205-B134-518E1EC25AF2}|TaskAPi.API\\TaskAPi.API.csproj|solutionrelative:taskapi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.application\\interfaces\\repositories\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|solutionrelative:taskapi.application\\interfaces\\repositories\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB040644-6510-47E3-8707-B2362C02DA11}|TaskAPI.Infrastructure\\TaskAPI.Infrastructure.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.infrastructure\\datacontext\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB040644-6510-47E3-8707-B2362C02DA11}|TaskAPI.Infrastructure\\TaskAPI.Infrastructure.csproj|solutionrelative:taskapi.infrastructure\\datacontext\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3522CD9F-47B6-4205-B134-518E1EC25AF2}|TaskAPi.API\\TaskAPi.API.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3522CD9F-47B6-4205-B134-518E1EC25AF2}|TaskAPi.API\\TaskAPi.API.csproj|solutionrelative:taskapi.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.application\\responses\\error codes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|solutionrelative:taskapi.application\\responses\\error codes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB040644-6510-47E3-8707-B2362C02DA11}|TaskAPI.Infrastructure\\TaskAPI.Infrastructure.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.infrastructure\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB040644-6510-47E3-8707-B2362C02DA11}|TaskAPI.Infrastructure\\TaskAPI.Infrastructure.csproj|solutionrelative:taskapi.infrastructure\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.application\\dtos\\taskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|solutionrelative:taskapi.application\\dtos\\taskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.application\\responses\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|solutionrelative:taskapi.application\\responses\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.application\\automapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|solutionrelative:taskapi.application\\automapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.application\\interfaces\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|solutionrelative:taskapi.application\\interfaces\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.application\\dtos\\taskquerypagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|solutionrelative:taskapi.application\\dtos\\taskquerypagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3522CD9F-47B6-4205-B134-518E1EC25AF2}|TaskAPi.API\\TaskAPi.API.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.api\\taskapi.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3522CD9F-47B6-4205-B134-518E1EC25AF2}|TaskAPi.API\\TaskAPi.API.csproj|solutionrelative:taskapi.api\\taskapi.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.application\\taskapi.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D4D3E051-90CE-4634-881F-135E870E56C2}|TaskAPI.Application\\TaskAPI.Application.csproj|solutionrelative:taskapi.application\\taskapi.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3522CD9F-47B6-4205-B134-518E1EC25AF2}|TaskAPi.API\\TaskAPi.API.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3522CD9F-47B6-4205-B134-518E1EC25AF2}|TaskAPi.API\\TaskAPi.API.csproj|solutionrelative:taskapi.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB040644-6510-47E3-8707-B2362C02DA11}|TaskAPI.Infrastructure\\TaskAPI.Infrastructure.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.infrastructure\\migrations\\20251107104120_createidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB040644-6510-47E3-8707-B2362C02DA11}|TaskAPI.Infrastructure\\TaskAPI.Infrastructure.csproj|solutionrelative:taskapi.infrastructure\\migrations\\20251107104120_createidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB040644-6510-47E3-8707-B2362C02DA11}|TaskAPI.Infrastructure\\TaskAPI.Infrastructure.csproj|c:\\users\\rowan\\documents\\taskmanagement\\taskapi.api\\taskapi.infrastructure\\migrations\\20251107090114_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB040644-6510-47E3-8707-B2362C02DA11}|TaskAPI.Infrastructure\\TaskAPI.Infrastructure.csproj|solutionrelative:taskapi.infrastructure\\migrations\\20251107090114_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\Validators\\TaskValidator.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Application\\Validators\\TaskValidator.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\Validators\\TaskValidator.cs",
+              "RelativeToolTip": "TaskAPI.Application\\Validators\\TaskValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:58:14.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Domain\\Entities\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Domain\\Entities\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Domain\\Entities\\TaskItem.cs",
+              "RelativeToolTip": "TaskAPI.Domain\\Entities\\TaskItem.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:35:07.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TimeoutMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPi.API\\Middlewares\\TimeoutMiddleware.cs",
+              "RelativeDocumentMoniker": "TaskAPi.API\\Middlewares\\TimeoutMiddleware.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPi.API\\Middlewares\\TimeoutMiddleware.cs",
+              "RelativeToolTip": "TaskAPi.API\\Middlewares\\TimeoutMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:03:55.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPi.API\\Program.cs",
+              "RelativeDocumentMoniker": "TaskAPi.API\\Program.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPi.API\\Program.cs",
+              "RelativeToolTip": "TaskAPi.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:52:52.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPi.API\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "TaskAPi.API\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPi.API\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "TaskAPi.API\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:11:31.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Infrastructure\\DataContext\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Infrastructure\\DataContext\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Infrastructure\\DataContext\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TaskAPI.Infrastructure\\DataContext\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:43:03.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\Interfaces\\Repositories\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Application\\Interfaces\\Repositories\\ITaskRepository.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\Interfaces\\Repositories\\ITaskRepository.cs",
+              "RelativeToolTip": "TaskAPI.Application\\Interfaces\\Repositories\\ITaskRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:44:18.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Infrastructure\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Infrastructure\\Services\\TaskService.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Infrastructure\\Services\\TaskService.cs",
+              "RelativeToolTip": "TaskAPI.Infrastructure\\Services\\TaskService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwBQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:57:58.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RequestResponse.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\Responses\\RequestResponse.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Application\\Responses\\RequestResponse.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\Responses\\RequestResponse.cs",
+              "RelativeToolTip": "TaskAPI.Application\\Responses\\RequestResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:16:00.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Error Codes.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\Responses\\Error Codes.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Application\\Responses\\Error Codes.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\Responses\\Error Codes.cs",
+              "RelativeToolTip": "TaskAPI.Application\\Responses\\Error Codes.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:21:26.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Infrastructure\\Repositories\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Infrastructure\\Repositories\\TaskRepository.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Infrastructure\\Repositories\\TaskRepository.cs",
+              "RelativeToolTip": "TaskAPI.Infrastructure\\Repositories\\TaskRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAkwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:47:31.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaskItemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\DTOs\\TaskItemDTO.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Application\\DTOs\\TaskItemDTO.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\DTOs\\TaskItemDTO.cs",
+              "RelativeToolTip": "TaskAPI.Application\\DTOs\\TaskItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T08:57:42.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\Responses\\PagedResult.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Application\\Responses\\PagedResult.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\Responses\\PagedResult.cs",
+              "RelativeToolTip": "TaskAPI.Application\\Responses\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T17:54:52.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\AutoMapper\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Application\\AutoMapper\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\AutoMapper\\MappingProfile.cs",
+              "RelativeToolTip": "TaskAPI.Application\\AutoMapper\\MappingProfile.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwA8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:32:22.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\Interfaces\\Services\\ITaskService.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Application\\Interfaces\\Services\\ITaskService.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\Interfaces\\Services\\ITaskService.cs",
+              "RelativeToolTip": "TaskAPI.Application\\Interfaces\\Services\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:45:09.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaskQueryPagination.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\DTOs\\TaskQueryPagination.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Application\\DTOs\\TaskQueryPagination.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\DTOs\\TaskQueryPagination.cs",
+              "RelativeToolTip": "TaskAPI.Application\\DTOs\\TaskQueryPagination.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:58:25.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251107104120_createIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Infrastructure\\Migrations\\20251107104120_createIdentity.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Infrastructure\\Migrations\\20251107104120_createIdentity.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Infrastructure\\Migrations\\20251107104120_createIdentity.cs",
+              "RelativeToolTip": "TaskAPI.Infrastructure\\Migrations\\20251107104120_createIdentity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:41:20.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TaskAPi.API.csproj",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPi.API\\TaskAPi.API.csproj",
+              "RelativeDocumentMoniker": "TaskAPi.API\\TaskAPi.API.csproj",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPi.API\\TaskAPi.API.csproj",
+              "RelativeToolTip": "TaskAPi.API\\TaskAPi.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-07T11:34:46.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TaskAPI.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\TaskAPI.Application.csproj",
+              "RelativeDocumentMoniker": "TaskAPI.Application\\TaskAPI.Application.csproj",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Application\\TaskAPI.Application.csproj",
+              "RelativeToolTip": "TaskAPI.Application\\TaskAPI.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-07T09:43:03.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20251107090114_initialDB.cs",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Infrastructure\\Migrations\\20251107090114_initialDB.cs",
+              "RelativeDocumentMoniker": "TaskAPI.Infrastructure\\Migrations\\20251107090114_initialDB.cs",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPI.Infrastructure\\Migrations\\20251107090114_initialDB.cs",
+              "RelativeToolTip": "TaskAPI.Infrastructure\\Migrations\\20251107090114_initialDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:01:14.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPi.API\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskAPi.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\ROWAN\\Documents\\TaskManagement\\TaskAPi.API\\TaskAPi.API\\appsettings.json",
+              "RelativeToolTip": "TaskAPi.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-07T08:52:08.637Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
